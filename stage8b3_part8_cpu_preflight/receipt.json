@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "cpu_only": true,
+  "synthetic_fixture": true,
+  "repo": "Ruichen-0079/Ruichen-0079-yuvi-psyche-public-assets",
+  "branch": "yuvi-8b3-part8-cpu-preflight-a3b3e241b2c949f9a5d3d809fa34ce7e",
+  "bytes": 12618070,
+  "sha256": "e3e1bdc5784950700857fcdac675c210b74f64f650c09533181ca51dcb642f65",
+  "fixture_commit": "38edd75119c38c84874389a2f7ddd8305c64b1e2",
+  "fixture_url": "https://raw.githubusercontent.com/Ruichen-0079/Ruichen-0079-yuvi-psyche-public-assets/38edd75119c38c84874389a2f7ddd8305c64b1e2/stage8b3_part8_cpu_preflight/fixture.bin",
+  "disconnect_window_open_utc": "2026-12-26T06:20:11.950623+00:00",
+  "write_started_utc": "2026-12-26T06:21:26.951637+00:00",
+  "verified_utc": "2026-12-26T06:21:34.123049+00:00",
+  "min_disconnect_wait_seconds": 75,
+  "note": "Browser closure is verified separately, not inferred from this receipt."
+}
