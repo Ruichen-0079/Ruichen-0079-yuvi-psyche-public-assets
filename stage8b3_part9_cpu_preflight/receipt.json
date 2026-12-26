@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "cpu_only": true,
+  "synthetic_fixture": true,
+  "secret_reads": 1,
+  "main_thread_secret_prefetch": true,
+  "handshake_seconds": 1.355144719000009,
+  "disconnect_window_open_utc": "2026-12-26T06:59:21.616620+00:00",
+  "disconnect_wait_seconds": 185.0,
+  "bytes": 12618070,
+  "sha256": "4bc44f25452d96820b4f7de508380c46630dc0f07f6f5a750797cb3934828053",
+  "branch": "yuvi-8b3-part9-cpu-88a5d2d7421e428499750f9fcb7bcc7f",
+  "commit": "d2c11d1d4a0b2244e3fcfa684b41ec11e38a6a73",
+  "artifact": "fixture.bin",
+  "write_started_utc": "2026-12-26T07:02:26.675150+00:00",
+  "verified_utc": "2026-12-26T07:02:33.576335+00:00"
+}
