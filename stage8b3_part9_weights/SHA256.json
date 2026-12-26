@@ -1,0 +1,12 @@
+{
+  "public_training_zip_sha256": "945b2d128d1579898ebb05ed7b9f45e7481f427a4020e80491370e2de8b70962",
+  "backbone_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "artifact_type": "FP32 readout plus public training-derived mean-direction buffer",
+  "bytes": 12617942,
+  "sha256": "65b1963b06192f534238683982fd795e07f192e80ca4113839da2ed15af77f24",
+  "branch": "yuvi-8b3-part9-weights-2125e59c713c4a9d9565a2346281f02a",
+  "commit": "e07a2671820c58ff9766f505d1dd9ea34e00c729",
+  "artifact": "readout_B_pglobal_cf.pt",
+  "write_started_utc": "2026-12-26T07:16:45.701024+00:00",
+  "verified_utc": "2026-12-26T07:16:52.609543+00:00"
+}
